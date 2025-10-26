@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AIエンジニアのポートフォリオサイト">
+    <title>AI Engineer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ヘッダー / ナビゲーション -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <a href="#home">AI Engineer</a>
+                </div>
+                <button class="nav-toggle" aria-label="メニュー">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in">AI Engineer</h1>
+            <p class="hero-subtitle fade-in-delay">Machine Learning | Deep Learning | AI Solutions</p>
+            <p class="hero-description fade-in-delay-2">
+                人工知能の力で未来を創造するエンジニア
+            </p>
+            <div class="hero-cta fade-in-delay-3">
+                <a href="#contact" class="btn btn-primary">お問い合わせ</a>
+                <a href="#projects" class="btn btn-secondary">プロジェクトを見る</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Aboutセクション -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="img/profile.jpg" alt="プロフィール写真" onerror="this.src='https://via.placeholder.com/300x300?text=Profile'">
+                </div>
+                <div class="about-text">
+                    <h3>AIエンジニアとして、革新的なソリューションを提供します</h3>
+                    <p>
+                        機械学習とディープラーニングの専門知識を活用し、
+                        実世界の課題を解決するAIソリューションを開発しています。
+                        データから価値を引き出し、ビジネスの成長を支援することに情熱を注いでいます。
+                    </p>
+                    <p>
+                        最新のAI技術をキャッチアップし続け、
+                        理論と実践のバランスを大切にしながら、
+                        スケーラブルで効率的なシステムの構築に取り組んでいます。
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Japan</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@example.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skillsセクション -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <!-- AI/ML -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> AI / Machine Learning</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">TensorFlow / Keras</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">PyTorch</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Scikit-learn</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data Science -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-chart-line"></i> Data Science</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Pandas / NumPy</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Data Visualization</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL / NoSQL</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cloud / MLOps -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud / MLOps</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">AWS / GCP</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Docker / Kubernetes</span>
+                                <span class="skill-level">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MLflow / DVC</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- その他 -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git / GitHub</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">FastAPI / Flask</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Linux / Shell</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projectsセクション -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="cv">Computer Vision</button>
+                <button class="filter-btn" data-filter="nlp">NLP</button>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="cv">
+                    <div class="project-image">
+                        <img src="img/projects/project1.jpg" alt="プロジェクト1" onerror="this.src='https://via.placeholder.com/400x300?text=Computer+Vision'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>画像認識システム</h3>
+                        <p>深層学習を用いた高精度な画像分類・物体検出システム</p>
+                        <div class="project-tags">
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">CNN</span>
+                            <span class="tag">OpenCV</span>
+                        </div>
+                        <a href="#" class="project-github"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="nlp">
+                    <div class="project-image">
+                        <img src="img/projects/project2.jpg" alt="プロジェクト2" onerror="this.src='https://via.placeholder.com/400x300?text=NLP'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>自然言語処理API</h3>
+                        <p>テキスト分析・感情分析を行うRESTful API</p>
+                        <div class="project-tags">
+                            <span class="tag">Transformers</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">BERT</span>
+                        </div>
+                        <a href="#" class="project-github"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <img src="img/projects/project3.jpg" alt="プロジェクト3" onerror="this.src='https://via.placeholder.com/400x300?text=ML+System'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>予測分析プラットフォーム</h3>
+                        <p>時系列データの予測モデルと可視化ダッシュボード</p>
+                        <div class="project-tags">
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">XGBoost</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                        <a href="#" class="project-github"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <img src="img/projects/project4.jpg" alt="プロジェクト4" onerror="this.src='https://via.placeholder.com/400x300?text=MLOps'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>MLOpsパイプライン</h3>
+                        <p>機械学習モデルのCI/CD自動化システム</p>
+                        <div class="project-tags">
+                            <span class="tag">MLflow</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">AWS</span>
+                        </div>
+                        <a href="#" class="project-github"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="cv">
+                    <div class="project-image">
+                        <img src="img/projects/project5.jpg" alt="プロジェクト5" onerror="this.src='https://via.placeholder.com/400x300?text=Video+Analytics'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>動画解析システム</h3>
+                        <p>リアルタイム動画からの行動認識・追跡システム</p>
+                        <div class="project-tags">
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">YOLO</span>
+                            <span class="tag">Flask</span>
+                        </div>
+                        <a href="#" class="project-github"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="nlp">
+                    <div class="project-image">
+                        <img src="img/projects/project6.jpg" alt="プロジェクト6" onerror="this.src='https://via.placeholder.com/400x300?text=Chatbot'">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AIチャットボット</h3>
+                        <p>大規模言語モデルを活用した対話型AIシステム</p>
+                        <div class="project-tags">
+                            <span class="tag">LLM</span>
+                            <span class="tag">LangChain</span>
+                            <span class="tag">React</span>
+                        </div>
+                        <a href="#" class="project-github"><i class="fab fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experienceセクション -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>シニアAIエンジニア</h3>
+                        <h4>テック企業株式会社</h4>
+                        <span class="timeline-date">2022年 - 現在</span>
+                        <p>機械学習モデルの開発とデプロイメントをリード。チーム内でMLOpsのベストプラクティスを確立し、モデルの本番環境への展開を効率化。</p>
+                        <ul>
+                            <li>画像認識システムの精度を15%向上</li>
+                            <li>MLパイプラインの構築により開発期間を40%短縮</li>
+                            <li>若手エンジニア3名のメンタリング</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>機械学習エンジニア</h3>
+                        <h4>AI スタートアップ株式会社</h4>
+                        <span class="timeline-date">2020年 - 2022年</span>
+                        <p>自然言語処理と推薦システムの開発に従事。顧客向けAIソリューションの設計から実装まで担当。</p>
+                        <ul>
+                            <li>推薦システムによりユーザーエンゲージメント20%向上</li>
+                            <li>感情分析モデルの開発と商用化</li>
+                            <li>クラウドインフラの設計と構築</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>データサイエンティスト</h3>
+                        <h4>データ分析企業株式会社</h4>
+                        <span class="timeline-date">2018年 - 2020年</span>
+                        <p>ビジネスデータの分析と予測モデルの構築。データドリブンな意思決定をサポート。</p>
+                        <ul>
+                            <li>売上予測モデルの開発により在庫コスト30%削減</li>
+                            <li>顧客セグメンテーション分析</li>
+                            <li>データ可視化ダッシュボードの構築</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>大学院 情報工学専攻</h3>
+                        <h4>〇〇大学大学院</h4>
+                        <span class="timeline-date">2016年 - 2018年</span>
+                        <p>機械学習とコンピュータビジョンを専攻。深層学習の研究に従事。</p>
+                        <ul>
+                            <li>国際会議での論文発表（2本）</li>
+                            <li>画像認識コンペティションで上位入賞</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contactセクション -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>お問い合わせ</h3>
+                    <p>プロジェクトのご相談や、ご質問がございましたらお気軽にご連絡ください。</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:contact@example.com">contact@example.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Tokyo, Japan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://kaggle.com" target="_blank" aria-label="Kaggle"><i class="fab fa-kaggle"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="お名前" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="メールアドレス" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="件名" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="メッセージ" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">送信</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 AI Engineer Portfolio. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
